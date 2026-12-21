@@ -44,6 +44,7 @@ DOMAIN-SUFFIX,bytedapm.com
 DOMAIN-SUFFIX,bytegecko-i18n.com
 DOMAIN-SUFFIX,byteintlapi.com
 DOMAIN-SUFFIX,capcut.com
+DOMAIN-SUFFIX,capcutapi.com
 DOMAIN-SUFFIX,careersatfb.com
 DOMAIN-SUFFIX,carstagram.com
 DOMAIN-SUFFIX,ccbaohe.com
@@ -401,6 +402,7 @@ DOMAIN-SUFFIX,x.com
 DOMAIN-SUFFIX,yogalayout.com
 DOMAIN-SUFFIX,zuckerberg.com
 DOMAIN-SUFFIX,zuckerberg.net
+PROCESS-NAME,CapCut.exe
 PROCESS-NAME,com.facebook.katana
 PROCESS-NAME,com.facebook.lite
 PROCESS-NAME,com.google.android.youtube
